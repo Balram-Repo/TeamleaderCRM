@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.ft.crm.integrationtest.IT_CreateDealWithCompanyTest"/>
+      <class name="com.ft.crm.smoketest.Smoke_CreateMeetingTest"/>
+      <class name="com.ft.crm.integrationtest.IT_ConvertQuotationToProjectTest"/>
+      <class name="com.ft.crm.endtoendtest.ST_DealWithMultipleQuotationTest"/>
+      <class name="com.ft.crm.smoketest.Smoke_CreateProductTest"/>
+      <class name="com.ft.crm.smoketest.Smoke_CreateCompanyTest"/>
+      <class name="com.ft.crm.endtoendtest.ST_AssignTasksToProjectsTest"/>
+      <class name="com.ft.crm.endtoendtest.ST_CreateProductInvoiceTest"/>
+      <class name="com.ft.crm.integrationtest.IT_CreateCompanyWithContactTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
